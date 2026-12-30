@@ -1,0 +1,6 @@
+{
+  "name": "US ETF Snapshot Dashboard",
+  "description": "Public analytics dashboard comparing US ETF 9406 and US Tech ETF 9407 using a static JSON snapshot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
